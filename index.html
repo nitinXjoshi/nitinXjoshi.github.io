@@ -5,20 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nitin Joshi | Portfolio</title>
   <style>
-    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f5f5f5; color: #333; }
-    header { background: #0d1117; color: white; padding: 3em 0; text-align: center; }
-    h1 { font-size: 2.5em; margin: 0; }
-    p.tagline { font-size: 1.2em; color: #aaa; }
-    section { padding: 2em; max-width: 800px; margin: auto; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #f8f9fa; color: #222; line-height: 1.6; }
+    header { background: #0d1117; color: white; padding: 2.5em 0; text-align: center; }
+    nav { background: #161b22; padding: 1em; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: 500; }
+    nav a:hover { color: #58a6ff; }
+    section { padding: 3em 1.5em; max-width: 900px; margin: auto; }
+    h2 { color: #0d1117; border-bottom: 3px solid #58a6ff; display: inline-block; margin-bottom: 1em; }
+    .projects { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5em; }
+    .card { background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); padding: 1.5em; width: 260px; text-align: left; }
+    .card h3 { margin-bottom: .5em; color: #0d1117; }
+    footer { background: #0d1117; color: white; text-align: center; padding: 1.5em; margin-top: 2em; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Nitin Joshi</h1>
-    <p class="tagline">Aspiring Euntrepreneur | Creator | Learner</p>
+    <h1>Hi, I'm Nitin Joshi 👋</h1>
+    <p>Aspiring Developer | Creator | Learner</p>
   </header>
 
-  <section>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
     <h2>About Me</h2>
     <p>I am a first-year Computer Science student at VIT Chennai, driven by passion for building meaningful solutions through technology. While early in my academic journey, I actively dive in opportunities which expand my skill set and am an active member in hackathons, technical projects and continuous learning.
 
@@ -31,10 +45,41 @@ Beyond academics, I am a passionate football player and fitness enthusiast.
 I am eager to contribute to impactful projects, BUILD and GROW. 🚀
 
 Open to connecting with professionals and peers.✌🏻</p>
+    <p>This portfolio is a window into that journey — showing how each idea, no matter how small, became a step toward becoming a better creator.</p>
   </section>
 
-  <footer style="background:#0d1117;color:white;text-align:center;padding:1em;">
-    © 2025 Nitin Joshi | <a href="https://github.com/nitinxjoshi" style="color:white;">GitHub</a>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Stack Operations</h3>
+        <p>A Python-based program that simulates stack data structure operations — push, pop, and display.</p>
+      </div>
+      <div class="card">
+        <h3>Water Spraying Alarm Clock</h3>
+        <p>An IoT prototype that literally sprays water to wake you up — a fun take on creative engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Programming: Python, C, HTML, CSS</li>
+      <li>Tools: Git, GitHub, VS Code</li>
+      <li>Soft Skills: Creativity, Problem Solving, Communication</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📧 Email: <a href="mailto:nitinxjoshi@gmail.com">nitinxjoshi@gmail.com</a></p>
+    <p>🔗 GitHub: <a href="https://github.com/nitinxjoshi">github.com/nitinxjoshi</a></p>
+  </section>
+
+  <footer>
+    © 2025 Nitin Joshi | Built with ❤️ using GitHub Pages
   </footer>
 </body>
 </html>
+
